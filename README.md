@@ -1,2 +1,2 @@
 # Aurora-Jewellery-Accessories-
-Aurora 
+Elevate your Aura
